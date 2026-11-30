@@ -1,4 +1,4 @@
-package lab7.exercise1.exercise1;
+package lab7.exercise1;
 /*
  * Name and Surname : Enes Atıcı
  * Student ID       : 240444030
