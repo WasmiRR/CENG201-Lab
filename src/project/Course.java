@@ -39,7 +39,7 @@ public class Course {
     //İptal veya dersi bırakma durumunda kayıt sayısını 1 azaltmak için;
 
     public boolean dropStudent(){
-        if (enrolledCount <=0){ // // Derse kayıtlı öğrenci yoksa sayıyı 0'ın altına düşürmemek için if statementi.
+        if (enrolledCount <=0){ // Derse kayıtlı öğrenci yoksa sayıyı 0'ın altına düşürmemek için if statementi.
             return false;
         }
         enrolledCount--;
